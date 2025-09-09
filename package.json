@@ -75,7 +75,7 @@
     "stylelint-config-standard": "^39.0.0",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.39.1",
-    "vite": "^7.1.2",
+    "vite": "^7.1.5",
     "vite-plugin-svgr": "^4.3.0",
     "vite-svg-2-webfont": "^5.0.0",
     "vite-tsconfig-paths": "^5.1.4",
